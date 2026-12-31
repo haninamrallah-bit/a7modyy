@@ -68,7 +68,9 @@ video{width:100%;border-radius:14px;max-height:75vh;background:#000}
 
   <section>
     <h2>فيديو لينا 🎬</h2>
-    <video id="vid" src="video.mp4" controls playsinline preload="metadata"></video>
+   < video controls width="100%">
+  <source src="1231_Trim.mp4" type="video/mp4">
+</video>
     <div id="ph" hidden>مكان الفيديو بتاعنا ❤️</div>
   </section>
 
@@ -105,8 +107,5 @@ $('open').onclick=()=>{$('intro').hidden=true;$('main').hidden=false;scrollTo(0,
 $('vid').onerror=()=>{$('vid').hidden=true;$('ph').hidden=false};
 $('love').onclick=()=>{party(10);$('reply').textContent='يبقى نبدأ السنة الجديدة سوا 🥰'};
 </script>
-<video controls width="100%">
-  <source src="1231_Trim.mp4" type="video/mp4">
-</video>
 </body>
 </html>
